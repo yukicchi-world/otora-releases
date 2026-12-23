@@ -16,9 +16,9 @@
 
 ### 縦画面・ホーム画面ウィジェット
 
-| 縦画面（スペクトラム・VUメーター） | 縦画面（レコード表示・LDAC） | ホーム画面ウィジェット |
-| :---: | :---: | :---: |
-| <img src="assets/screenshots/portrait-spectrum-vu.png" width="240" alt="縦画面 スペクトラム・VUメーター"> | <img src="assets/screenshots/portrait-vinyl-vu.png" width="240" alt="縦画面 レコード表示・LDAC"> | <img src="assets/screenshots/home-widget.png" width="240" alt="ホーム画面ウィジェット"> |
+| 縦画面（スペクトラム・VUメーター） | 縦画面（レコード表示・LDAC） | ホーム画面ウィジェット | Bluetooth コーデック・送信設定 |
+| :---: | :---: | :---: | :---: |
+| <img src="assets/screenshots/portrait-spectrum-vu.png" width="200" alt="縦画面 スペクトラム・VUメーター"> | <img src="assets/screenshots/portrait-vinyl-vu.png" width="200" alt="縦画面 レコード表示・LDAC"> | <img src="assets/screenshots/home-widget.png" width="200" alt="ホーム画面ウィジェット"> | <img src="assets/screenshots/codec-settings.png" width="200" alt="Bluetooth コーデック・送信設定"> |
 
 ### 横画面
 
